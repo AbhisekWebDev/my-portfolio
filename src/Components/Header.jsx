@@ -46,7 +46,7 @@ function Header() {
           <motion.div variants={fadeUp} className="text-2xl md:text-3xl font-bold text-gray-600 dark:text-gray-300 mb-6 h-12">
             <Typewriter
               options={{
-                strings: ['A Fullstack Developer', 'An App Developer', 'A Software Engineer'],
+                strings: ['Data Science', 'Research', 'A Software Engineer'],
                 autoStart: true,
                 loop: true,
                 delay: 50,

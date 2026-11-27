@@ -50,7 +50,7 @@ function Footer() {
         <div>
           <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-4">Services</h2>
           <ul className="space-y-2 text-gray-600 dark:text-gray-400 text-sm font-medium">
-            {['Software Development', 'Web Development', 'MERN Stack', 'API Design'].map(s => (
+            {['Data Science', '', 'Analytics', 'Research', 'Software Engineering'].map(s => (
                 <li key={s} className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors cursor-pointer hover:translate-x-1 duration-200 block">
                     {s}
                 </li>

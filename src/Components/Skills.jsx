@@ -1,28 +1,66 @@
 import React from 'react'
-import { FaHtml5, FaReact, FaNodeJs, FaPhp, FaJava, FaPython } from "react-icons/fa"
-import { SiMongodb, SiMysql, SiExpress, SiC, SiJavascript } from "react-icons/si"
+// import { FaHtml5, FaReact, FaNodeJs, FaPhp, FaJava, FaPython } from "react-icons/fa"
+// import { SiMongodb, SiMysql, SiExpress, SiC, SiJavascript } from "react-icons/si"
 import { motion } from "framer-motion"
+import { FaPython, FaDatabase, FaChartBar, FaChartArea, FaChartLine, FaFileExcel, FaFilePowerpoint, } from "react-icons/fa";
+import {
+  SiPandas,
+  SiNumpy,
+  SiScikitlearn,
+  SiMysql,
+  SiPostgresql,
+  SiJupyter,
+  SiTableau,
+  SiTensorflow,
+  SiR,
+} from "react-icons/si";
+import { TbMathFunction, TbChartDots } from "react-icons/tb";
+
 
 // 1. Data
 const skillsData = [
   // Row 1
+  // [
+  //   { name: "HTML5", icon: <FaHtml5 className="text-orange-500" /> },
+  //   { name: "React", icon: <FaReact className="text-cyan-400" /> },
+  //   { name: "React Native", icon: <FaReact className="text-cyan-400" /> },
+  //   { name: "Node.js", icon: <FaNodeJs className="text-green-600" /> },
+  //   { name: "JavaScript", icon: <SiJavascript className="text-yellow-400" /> },
+  // ],
+  // // Row 2
+  // [
+  //   { name: "MongoDB", icon: <SiMongodb className="text-green-500" /> },
+  //   { name: "MySQL", icon: <SiMysql className="text-blue-500" /> },
+  //   { name: "Express", icon: <SiExpress className="text-gray-500 dark:text-white" /> },
+  //   { name: "Python", icon: <FaPython className="text-yellow-500" /> },
+  //   { name: "Java", icon: <FaJava className="text-red-600" /> },
+  //   { name: "PHP", icon: <FaPhp className="text-indigo-500" /> },
+  //   { name: "C", icon: <SiC className="text-blue-500" /> },
+  // ]
+
+  // Row 1: Core Languages, Querying & Data Manipulation
   [
-    { name: "HTML5", icon: <FaHtml5 className="text-orange-500" /> },
-    { name: "React", icon: <FaReact className="text-cyan-400" /> },
-    { name: "React Native", icon: <FaReact className="text-cyan-400" /> },
-    { name: "Node.js", icon: <FaNodeJs className="text-green-600" /> },
-    { name: "JavaScript", icon: <SiJavascript className="text-yellow-400" /> },
-  ],
-  // Row 2
-  [
-    { name: "MongoDB", icon: <SiMongodb className="text-green-500" /> },
-    { name: "MySQL", icon: <SiMysql className="text-blue-500" /> },
-    { name: "Express", icon: <SiExpress className="text-gray-500 dark:text-white" /> },
     { name: "Python", icon: <FaPython className="text-yellow-500" /> },
-    { name: "Java", icon: <FaJava className="text-red-600" /> },
-    { name: "PHP", icon: <FaPhp className="text-indigo-500" /> },
-    { name: "C", icon: <SiC className="text-blue-500" /> },
+    { name: "Pandas", icon: <SiPandas className="text-indigo-600" /> },
+    { name: "NumPy", icon: <SiNumpy className="text-blue-500" /> },
+    { name: "MySQL", icon: <SiMysql className="text-blue-600" /> },
+    // { name: "PostgreSQL", icon: <SiPostgresql className="text-sky-600" /> },
+    // { name: "R Programming", icon: <SiR className="text-blue-700" /> },
+    { name: "MS Excel", icon: <FaFileExcel className="text-emerald-600" /> },
+  ],
+  // Row 2: Machine Learning, Visualization & Statistical Research
+  [
+    { name: "Scikit-Learn", icon: <SiScikitlearn className="text-orange-500" /> },
+    // { name: "TensorFlow", icon: <SiTensorflow className="text-amber-500" /> },
+    { name: "Recharts / Viz", icon: <FaChartLine className="text-[#4A4453]" /> },
+    // { name: "Tableau / BI", icon: <SiTableau className="text-blue-500" /> },
+    { name: "Jupyter", icon: <SiJupyter className="text-orange-600" /> },
+    { name: "Statistical EDA", icon: <TbMathFunction className="text-emerald-600" /> },
+    { name: "Secondary Research", icon: <FaChartBar className="text-purple-600" /> },
+    { name: "Matplotlib", icon: <FaChartArea className="text-sky-700" /> },
+    { name: "PowerPoint", icon: <FaFilePowerpoint className="text-orange-600" /> },
   ]
+
 ]
 
 // 2. Marquee Component (Fixed Logic + Glassmorphism)

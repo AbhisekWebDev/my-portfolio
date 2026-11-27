@@ -20,11 +20,11 @@ function AboutMe() {
 
           <div className="space-y-6 text-center md:text-left">
               <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
-                👋 <span className="font-semibold text-gray-900 dark:text-white">Hi there!</span> I am a full-stack developer passionate about the <span className="text-blue-500 font-bold">Software Engineering</span>, App development and MERN stack.
+                👋 <span className="font-semibold text-gray-900 dark:text-white">Hi there!</span> I am a Software Engineer passionate about the <span className="text-blue-500 font-bold">Data Science and Analytics</span>, App development and Visualization.
               </p>
               
               <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
-                I love blending technology with art — seamlessly moving from coding complex algorithms to photography and sketching. 
+                
                 I believe in writing clean code and building user interfaces that are not just functional, but delightful to use.
               </p>
 
