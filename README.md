@@ -1,6 +1,6 @@
 # 🚀 Personal Portfolio | Abhisek Kumar
 
-A responsive, high-performance portfolio website showcasing my journey as a Full-Stack Web Developer. Built with the MERN stack and optimized for speed and SEO.
+A responsive, high-performance portfolio website showcasing my journey as a Data science and Analist. Built with the MERN stack and optimized for speed and SEO.
 
 **🔗 Live Demo:** [my-portfolio-gamma-pied-15.vercel.app](https://my-portfolio-gamma-pied-15.vercel.app/)
 
