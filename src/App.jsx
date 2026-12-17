@@ -35,7 +35,7 @@ function App() {
 
     {/* 1. SEO META TAGS */}
       <Helmet>
-        <title>Abhishek Kumar | Data Science & Analytics</title>
+        <title>Abhishek Kumar | Data Science And Analytics</title>
         <meta name="description" content="Portfolio of Abhishek Kumar, a Fullstack Web Developer specializing in MERN Stack, React, Node.js, and modern web design." />
         <meta name="keywords" content="Abhishek Kumar, MERN Stack, Fullstack Developer, React Developer, Web Developer Portfolio" />
         <meta name="author" content="Abhishek Kumar" />
