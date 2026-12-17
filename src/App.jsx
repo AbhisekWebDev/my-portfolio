@@ -91,7 +91,7 @@ function App() {
                 <Education/>
                 <Projects/>
                 <AboutMe/>
-                <Resume/>
+                {/* <Resume/> */}
                 <MySocials/>
                 <ContactMe/>
                 <ParticleBackground/>
