@@ -72,7 +72,7 @@ function Footer() {
 
       {/* Copyright - Added lighter border */}
       <div className="mt-12 pt-8 border-t border-gray-200/50 dark:border-slate-700/50 text-center text-sm text-gray-500 dark:text-gray-500 font-medium">
-        © 2025 Abhisek Kumar. All Rights Reserved.
+        © 2025 Abhisek Kumar.
       </div>
     </footer>
   )
