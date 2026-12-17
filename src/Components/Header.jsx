@@ -56,6 +56,9 @@ function Header() {
 
           <motion.p variants={fadeUp} className="text-gray-600 dark:text-gray-400 max-w-lg mx-auto md:mx-0 mb-8 text-lg leading-relaxed">
             Passionate about creating modern, scalable, and user-friendly applications. Let’s bring ideas to life with clean code and innovative design.
+            <br>
+               I transform raw datasets into validated statistical models, reproducible Python workflows, and clear visual research.
+            </br>
           </motion.p>
 
           <motion.div variants={fadeUp} className="flex flex-wrap gap-4 justify-center md:justify-start mb-12">
