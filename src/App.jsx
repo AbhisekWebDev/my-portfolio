@@ -34,21 +34,21 @@ function App() {
     {/* 1. SEO META TAGS */}
       <Helmet>
         <title>Abhishek Kumar | Data Science And Analytics</title>
-        <meta name="description" content="Portfolio of Abhishek Kumar, a Fullstack Web Developer specializing in MERN Stack, React, Node.js, and modern web design." />
-        <meta name="keywords" content="Abhishek Kumar, MERN Stack, Fullstack Developer, React Developer, Web Developer Portfolio" />
+        <meta name="description" content="Data Science & Analytics portfolio of Abhishek Kumar, specializing in Python, statistical modeling, exploratory data analysis, and data visualization." />
+        <meta name="keywords" content="Abhishek Kumar, Data Science, Data Analytics, Python, Statistical Modeling, Machine Learning, Data Visualization, Portfolio, Full Stack" />
         <meta name="author" content="Abhishek Kumar" />
         
         {/* Open Graph / Facebook (Makes shared links look good) */}
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Abhishek Kumar | Fullstack Developer" />
-        <meta property="og:description" content="Check out my portfolio featuring MERN stack projects and creative designs." />
+        <meta property="og:title" content="Abhishek Kumar | Data Science & Analytics" />
+        <meta property="og:description" content="Explore my Data Science & Analytics portfolio featuring Python workflows, statistical models, and visual research." />
         <meta property="og:image" content="https://your-portfolio-url.com/preview-image.png" /> {/* Add a screenshot of your site */}
         <meta property="og:url" content="https://your-portfolio-url.com/" />
         
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Abhishek Kumar | Fullstack Developer" />
-        <meta name="twitter:description" content="MERN Stack Developer portfolio." />
+        <meta name="twitter:title" content="Abhishek Kumar | Data Science & Analytics" />
+        <meta name="twitter:description" content="Data Science & Analytics portfolio of Abhishek Kumar." />
         <meta name="twitter:image" content="https://your-portfolio-url.com/preview-image.png" />
       </Helmet>
 
