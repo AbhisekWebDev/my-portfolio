@@ -18,7 +18,7 @@ function Projects() {
     const [projects, setProjects] = useState([]);
     const [loading, setLoading] = useState(true);
     const githubUsername = "AbhisekWebDev";
-    const selectedRepos = ["Academic-Admin-Sys", "A.I.E.M.D-Project-GTTI", "JS-Weather-API"];
+    const selectedRepos = ["passenger-vehicle-analytics", "Academic-Admin-Sys", "A.I.E.M.D-Project-GTTI", "JS-Weather-API"];
 
     useEffect(() => {
         const fetchProjects = async () => {
