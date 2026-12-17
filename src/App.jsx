@@ -2,8 +2,6 @@ import { ThemeProvider } from './context/ThemeContext'
 import { motion } from "framer-motion"
 import Header from './Components/Header'
 import Navbar from './Components/Navbar'
-// import HeroAnalytics from './Components/HeroAnalytics';
-// import ProjectLab from './Components/ProjectLab';
 
 // import Skills from "./Components/Skills"
 // import Projects from "./Components/Projects"
@@ -78,12 +76,6 @@ function App() {
             <Navbar/>
             <div className="pt-16">
                 <Header/>
-
-                {/* Editorial Hero + 4-KPI Strip */}
-            {/* <HeroAnalytics /> */}
-
-            {/* Interactive Recharts + Python Methodology Workbench */}
-            {/* <ProjectLab /> */}
                 
                 {/* Wrap lazy components in Suspense */}
                 <Suspense fallback={<div className="text-center py-20">Loading...</div>}>  
