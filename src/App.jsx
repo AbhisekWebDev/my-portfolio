@@ -43,7 +43,7 @@ function App() {
         <meta property="og:title" content="Abhishek Kumar | Data Science & Analytics" />
         <meta property="og:description" content="Explore my Data Science & Analytics portfolio featuring Python workflows, statistical models, and visual research." />
         <meta property="og:image" content="https://my-portfolio-gamma-pied-15.vercel.app/preview-image.png" /> {/* Add a screenshot of your site */}
-        <meta property="og:url" content="https://my-portfolio-gamma-pied-15.vercel.app" />
+        <meta property="og:url" content="https://my-portfolio-gamma-pied-15.vercel.app/" />
         
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
