@@ -64,7 +64,9 @@ function App() {
             <div className="absolute bottom-[-10%] right-[-10%] w-96 h-96 bg-cyan-500/20 dark:bg-cyan-500/10 rounded-full blur-[100px] animate-pulse"></div>
 
             {/* 2. Particles (Geometric Constellation) */}
+          <Suspense fallback={null}>
             <ParticleBackground />
+          </Suspense>
 
             <div className="absolute bottom-[-20%] left-[20%] right-[20%] h-[500px] bg-purple-500/20 dark:bg-purple-500/10 rounded-full blur-[120px] animate-pulse"></div>
             
