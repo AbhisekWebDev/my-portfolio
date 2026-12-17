@@ -23,7 +23,7 @@ const AboutMe = lazy(() => import('./Components/AboutMe'));
 const MySocials = lazy(() => import('./Components/MySocials'));
 const ContactMe = lazy(() => import('./Components/ContactMe'));
 const Footer = lazy(() => import('./Components/Footer'));
-const Resume = lazy(() => import('./Components/Resume'));
+// const Resume = lazy(() => import('./Components/Resume'));
 const Education = lazy(() => import('./Components/Education'));
 const ParticleBackground = lazy(() => import('./Components/ParticleBackground'));
 
